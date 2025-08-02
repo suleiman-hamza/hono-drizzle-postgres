@@ -5,7 +5,9 @@
   "main": "src/index.ts",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "tsx src/index.tsx"
+    "start": "tsx src/index.tsx",
+    "generate": "drizzle-kit generate",
+		"migrate": "drizzle-kit migrate"
   },
   "author": "suleiman hamza",
   "license": "ISC",
